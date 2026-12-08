@@ -1,0 +1,13 @@
+# The storefront lives in Frontend/ (React + Vite). Build it from there and
+# publish the generated dist/ folder.
+[build]
+  base = "Frontend"
+  command = "npm ci --include=dev && npm run build"
+  publish = "dist"
+
+# React Router handles routes like /shop or /admin in the browser, so every
+# unknown path must serve index.html instead of a 404.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
