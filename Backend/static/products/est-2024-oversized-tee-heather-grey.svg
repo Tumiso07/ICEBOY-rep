@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F1F1EF"/><stop offset="1" stop-color="#F1F1EF"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".10"/><stop offset=".35" stop-color="#fff" stop-opacity=".06"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+    <radialGradient id="shadow"><stop offset="0" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  
+    <ellipse cx="400" cy="905" rx="300" ry="26" fill="url(#shadow)"/>
+    <path d="M270,170 C320,212 480,212 530,170 L690,228 L772,420 L656,462 L632,380 L636,880 Q400,902 164,880 L168,380 L144,462 L28,420 L110,228 Z" fill="#BFC5CC"/>
+    <path d="M270,170 C320,212 480,212 530,170 L690,228 L772,420 L656,462 L632,380 L636,880 Q400,902 164,880 L168,380 L144,462 L28,420 L110,228 Z" fill="url(#sheen)"/>
+    <path d="M270,170 C320,212 480,212 530,170" stroke="#a6acb3" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <path d="M168,380 L172,860 M632,380 L628,860" stroke="#000" stroke-opacity=".06" stroke-width="3"/>
+    <text x="400" y="440" fill="#244783" font-family="Arial,sans-serif" font-weight="800" font-size="88" letter-spacing="6" text-anchor="middle">ICE BOY</text><text x="400" y="510" fill="#244783" font-family="Arial,sans-serif" font-size="32" letter-spacing="20" text-anchor="middle">EST. 2024</text>
+</svg>

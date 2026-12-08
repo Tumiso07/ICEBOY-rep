@@ -1,0 +1,60 @@
+[
+  {
+    "id": 16,
+    "name": "ICE BOY LONG SLEEVE & PANTS",
+    "slug": "ice-boy-long-sleeve-pants",
+    "description": "Step into comfort and style with the ICEBOY Signature Activewear Set. Designed for a modern, sporty look, this two-piece outfit features a stylish long-sleeve cropped top paired with matching high-waisted leggings.\n\nFinished with the signature ICEBOY branding, this set combines a clean, minimalist design with everyday versatility. Perfect for casual outings, active lifestyles and relaxed everyday wear.\n\nProduct Details:\n\nTwo-piece matching set\n\nLong-sleeve cropped top\n\nHigh-waisted fitted leggings\n\nSignature ICEBOY branding\n\nAvailable in Black and Cream\n\nComfortable, stylish and versatile\n\nAvailable Colours: Black | Cream",
+    "price": 149999,
+    "compareAt": null,
+    "category": "TSHIRT",
+    "colors": [
+      {
+        "hex": "#000000",
+        "name": "Black"
+      },
+      {
+        "hex": "#F2F4F8",
+        "name": "Cream"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "stock": 500,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isActive": true,
+    "soldCount": 0,
+    "createdAt": "2026-12-02T10:00:20.357Z",
+    "updatedAt": "2026-12-02T10:10:48.847Z",
+    "images": [
+      {
+        "id": 36,
+        "url": "/uploads/products/2cd93dca-c4ed-4104-a69d-c79581a38c4b.png",
+        "publicId": "local:products/2cd93dca-c4ed-4104-a69d-c79581a38c4b.png",
+        "position": 0,
+        "productId": 16
+      },
+      {
+        "id": 37,
+        "url": "/uploads/products/adad3c44-c84d-46b9-8263-94b0e18e878a.png",
+        "publicId": "local:products/adad3c44-c84d-46b9-8263-94b0e18e878a.png",
+        "position": 1,
+        "productId": 16
+      },
+      {
+        "id": 38,
+        "url": "/uploads/products/8650a5eb-3091-4ff0-a717-b2645fd75d8d.png",
+        "publicId": "local:products/8650a5eb-3091-4ff0-a717-b2645fd75d8d.png",
+        "position": 2,
+        "productId": 16
+      }
+    ]
+  }
+]

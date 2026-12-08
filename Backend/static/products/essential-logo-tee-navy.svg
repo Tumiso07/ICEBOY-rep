@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F1F1EF"/><stop offset="1" stop-color="#F1F1EF"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".10"/><stop offset=".35" stop-color="#fff" stop-opacity=".06"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+    <radialGradient id="shadow"><stop offset="0" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  
+    <ellipse cx="400" cy="905" rx="300" ry="26" fill="url(#shadow)"/>
+    <path d="M270,170 C320,212 480,212 530,170 L690,228 L772,420 L656,462 L632,380 L636,880 Q400,902 164,880 L168,380 L144,462 L28,420 L110,228 Z" fill="#244783"/>
+    <path d="M270,170 C320,212 480,212 530,170 L690,228 L772,420 L656,462 L632,380 L636,880 Q400,902 164,880 L168,380 L144,462 L28,420 L110,228 Z" fill="url(#sheen)"/>
+    <path d="M270,170 C320,212 480,212 530,170" stroke="#3d609c" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <path d="M168,380 L172,860 M632,380 L628,860" stroke="#000" stroke-opacity=".06" stroke-width="3"/>
+    <g transform="translate(520,330) scale(.38)">
+  <g fill="#FFFFFF" font-family="'Helvetica Neue',Arial,sans-serif" font-weight="800" text-anchor="middle">
+    <text x="-114" y="21.599999999999998" font-size="60" letter-spacing="2.4">ICE</text>
+    <text x="120" y="21.599999999999998" font-size="60" letter-spacing="2.4">BOY</text>
+  </g>
+  <g stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" fill="none"><line x1="0" y1="0" x2="0.0" y2="-33.0"/><line x1="0.0" y1="-14.8" x2="-7.5" y2="-22.3"/><line x1="0.0" y1="-14.8" x2="7.5" y2="-22.3"/><line x1="0.0" y1="-23.8" x2="-5.1" y2="-28.9"/><line x1="0.0" y1="-23.8" x2="5.1" y2="-28.9"/><line x1="0" y1="0" x2="28.6" y2="-16.5"/><line x1="12.9" y1="-7.4" x2="15.6" y2="-17.6"/><line x1="12.9" y1="-7.4" x2="23.1" y2="-4.7"/><line x1="20.6" y1="-11.9" x2="22.5" y2="-18.9"/><line x1="20.6" y1="-11.9" x2="27.6" y2="-10.0"/><line x1="0" y1="0" x2="28.6" y2="16.5"/><line x1="12.9" y1="7.4" x2="23.1" y2="4.7"/><line x1="12.9" y1="7.4" x2="15.6" y2="17.6"/><line x1="20.6" y1="11.9" x2="27.6" y2="10.0"/><line x1="20.6" y1="11.9" x2="22.5" y2="18.9"/><line x1="0" y1="0" x2="0.0" y2="33.0"/><line x1="0.0" y1="14.8" x2="7.5" y2="22.3"/><line x1="0.0" y1="14.8" x2="-7.5" y2="22.3"/><line x1="0.0" y1="23.8" x2="5.1" y2="28.9"/><line x1="0.0" y1="23.8" x2="-5.1" y2="28.9"/><line x1="0" y1="0" x2="-28.6" y2="16.5"/><line x1="-12.9" y1="7.4" x2="-15.6" y2="17.6"/><line x1="-12.9" y1="7.4" x2="-23.1" y2="4.7"/><line x1="-20.6" y1="11.9" x2="-22.5" y2="18.9"/><line x1="-20.6" y1="11.9" x2="-27.6" y2="10.0"/><line x1="0" y1="0" x2="-28.6" y2="-16.5"/><line x1="-12.9" y1="-7.4" x2="-23.1" y2="-4.7"/><line x1="-12.9" y1="-7.4" x2="-15.6" y2="-17.6"/><line x1="-20.6" y1="-11.9" x2="-27.6" y2="-10.0"/><line x1="-20.6" y1="-11.9" x2="-22.5" y2="-18.9"/></g>
+  </g>
+</svg>

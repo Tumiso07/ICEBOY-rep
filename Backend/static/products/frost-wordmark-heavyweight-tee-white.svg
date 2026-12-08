@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F1F1EF"/><stop offset="1" stop-color="#F1F1EF"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".10"/><stop offset=".35" stop-color="#fff" stop-opacity=".06"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+    <radialGradient id="shadow"><stop offset="0" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  
+    <ellipse cx="400" cy="905" rx="300" ry="26" fill="url(#shadow)"/>
+    <path d="M270,170 C320,212 480,212 530,170 L690,228 L772,420 L656,462 L632,380 L636,880 Q400,902 164,880 L168,380 L144,462 L28,420 L110,228 Z" fill="#FFFFFF"/>
+    <path d="M270,170 C320,212 480,212 530,170 L690,228 L772,420 L656,462 L632,380 L636,880 Q400,902 164,880 L168,380 L144,462 L28,420 L110,228 Z" fill="url(#sheen)"/>
+    <path d="M270,170 C320,212 480,212 530,170" stroke="#e6e6e6" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <path d="M168,380 L172,860 M632,380 L628,860" stroke="#000" stroke-opacity=".06" stroke-width="3"/>
+    <g transform="translate(400,470)">
+  <g fill="#244783" font-family="'Helvetica Neue',Arial,sans-serif" font-weight="800" text-anchor="middle">
+    <text x="-133" y="25.2" font-size="70" letter-spacing="2.8000000000000003">ICE</text>
+    <text x="140" y="25.2" font-size="70" letter-spacing="2.8000000000000003">BOY</text>
+  </g>
+  <g stroke="#244783" stroke-width="4.9" stroke-linecap="round" fill="none"><line x1="0" y1="0" x2="0.0" y2="-38.5"/><line x1="0.0" y1="-17.3" x2="-8.7" y2="-26.0"/><line x1="0.0" y1="-17.3" x2="8.7" y2="-26.0"/><line x1="0.0" y1="-27.7" x2="-6.0" y2="-33.7"/><line x1="0.0" y1="-27.7" x2="6.0" y2="-33.7"/><line x1="0" y1="0" x2="33.3" y2="-19.3"/><line x1="15.0" y1="-8.7" x2="18.2" y2="-20.6"/><line x1="15.0" y1="-8.7" x2="26.9" y2="-5.5"/><line x1="24.0" y1="-13.9" x2="26.2" y2="-22.0"/><line x1="24.0" y1="-13.9" x2="32.2" y2="-11.7"/><line x1="0" y1="0" x2="33.3" y2="19.2"/><line x1="15.0" y1="8.7" x2="26.9" y2="5.5"/><line x1="15.0" y1="8.7" x2="18.2" y2="20.6"/><line x1="24.0" y1="13.9" x2="32.2" y2="11.7"/><line x1="24.0" y1="13.9" x2="26.2" y2="22.0"/><line x1="0" y1="0" x2="0.0" y2="38.5"/><line x1="0.0" y1="17.3" x2="8.7" y2="26.0"/><line x1="0.0" y1="17.3" x2="-8.7" y2="26.0"/><line x1="0.0" y1="27.7" x2="6.0" y2="33.7"/><line x1="0.0" y1="27.7" x2="-6.0" y2="33.7"/><line x1="0" y1="0" x2="-33.3" y2="19.3"/><line x1="-15.0" y1="8.7" x2="-18.2" y2="20.6"/><line x1="-15.0" y1="8.7" x2="-26.9" y2="5.5"/><line x1="-24.0" y1="13.9" x2="-26.2" y2="22.0"/><line x1="-24.0" y1="13.9" x2="-32.2" y2="11.7"/><line x1="0" y1="0" x2="-33.3" y2="-19.3"/><line x1="-15.0" y1="-8.7" x2="-26.9" y2="-5.5"/><line x1="-15.0" y1="-8.7" x2="-18.2" y2="-20.6"/><line x1="-24.0" y1="-13.9" x2="-32.2" y2="-11.7"/><line x1="-24.0" y1="-13.9" x2="-26.2" y2="-22.0"/></g>
+  <text x="0" y="87.5" fill="#244783" font-family="Arial,sans-serif" font-size="19.6" letter-spacing="8.4" text-anchor="middle">EST. 2024</text></g>
+</svg>
