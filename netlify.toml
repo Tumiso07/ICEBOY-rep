@@ -1,0 +1,17 @@
+# The storefront is a Vite + React app inside Frontend/.
+[build]
+  base = "Frontend"
+  # Install dependencies (including dev deps such as Vite) before building,
+  # so the build works even when node_modules hasn't been installed yet.
+  command = "npm ci --include=dev && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Single-page app: let React Router handle every route (e.g. /shop, /admin, /product/x)
+# instead of returning Netlify's 404 page on refresh or deep links.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
